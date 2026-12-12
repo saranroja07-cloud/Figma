@@ -276,9 +276,9 @@ output styles.css
 ~~~
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-10 215352.png>)
-![alt text](<Screenshot 2026-12-10 215340.png>)
-![alt text](<Screenshot 2026-12-10 215329.png>)
+![alt text](<Screenshot 2026-12-12 102710.png>)
+![alt text](<Screenshot 2026-12-12 102738.png>)
+![alt text](<Screenshot 2026-12-12 102802.png>)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
